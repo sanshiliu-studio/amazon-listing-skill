@@ -4,10 +4,12 @@ Use this checklist before returning final listing copy.
 
 ## Required Checks
 
+- Working-directory style notes and correction records are used only for their identified task, product, or version. No incidental work example, product fact, or one-off style choice has become a shared rule or another task's default without the user's explicit instruction to generalize it. Apply the scope rules in `SKILL.md` when maintaining this skill.
+
 - Multilingual output has an independent copyable `text` block per language/marketplace/version, including translation or proofreading versions. No mixed-language block, alternating translations, or bilingual table. Language labels remain outside; requested TXT downloads are separate files per language/marketplace/version.
 
 - Requested copy is delivered in copyable `text` blocks; labels for single fields, version identifiers, Review Notes, counts, and risk explanations remain outside the blocks. A requested TXT download contains only the copy in UTF-8.
-- For optimization, every supplied detail and distinct keyword is accounted for in the requested copy, not merely in notes; only explicitly approved changes or evidenced trademark-infringement corrections remove content. Internal Search Terms duplicates may be consolidated without losing unique words. Check specific lists (including installation surfaces), qualifications, quantities, and limitations individually.
+- For optimization, every supplied detail and distinct keyword is accounted for in the requested copy, not merely in notes; only explicitly approved changes or evidenced trademark-infringement corrections remove content. Internal Search Terms duplicates may be consolidated without losing unique words. Check each supplied attribute, list item, applicable condition, qualification, quantity, and limitation individually.
 - Apply the preservation rules in `SKILL.md` before the field checks below. A non-trademark failure is surfaced with a proposed correction for the user's decision; it does not authorize deleting supplied content or claiming the unresolved review draft is compliant.
 
 - Title is at or below the verified marketplace/category limit or explicitly selected draft budget; these are not automatically equivalent.

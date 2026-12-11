@@ -1,0 +1,28 @@
+# Publish only explicitly listed skill source files.
+# Local product inputs, outputs, notes, archives, and credentials stay untracked.
+*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/SKILL.md
+!/README.md
+!/README.en.md
+!/RELEASE_NOTES.md
+!/Update Log.md
+!/使用说明.md
+!/agents/
+!/agents/openai.yaml
+!/assets/
+!/assets/readme-banner.svg
+!/references/
+!/references/amazon-title-rules.md
+!/references/amazon-bullet-rules.md
+!/references/amazon-description-rules.md
+!/references/amazon-search-terms.md
+!/references/category-writing-examples.md
+!/references/compliance-checklist.md
+!/references/trademark-internet-check.md
+!/scripts/
+!/scripts/validate_listing.py
+!/tests/
+!/tests/test_validate_listing.py

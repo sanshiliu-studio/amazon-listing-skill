@@ -1,0 +1,10 @@
+# Extra protection for Git source archives; publish from a reviewed source tree.
+/outputs export-ignore
+/output export-ignore
+/listing-output export-ignore
+/历史版本 export-ignore
+/.env export-ignore
+/.env.* export-ignore
+/*.local.* export-ignore
+/*风格记录* export-ignore
+/*修改记录* export-ignore

@@ -129,6 +129,12 @@ General listing workflows are supported. Saudi Arabia, Egypt, Turkiye, the UAE, 
 python -B -m unittest discover -s tests -v
 ```
 
+## Protecting work data in releases
+
+Publish only the source files explicitly allowed by `.gitignore`. Product inputs/outputs, task-specific style and correction records, historical working copies, and credentials are excluded. Review the allowlist when adding reusable source files; build releases from a reviewed source tree rather than zipping the whole working directory.
+
+Task-specific records become general rules only on explicit user instruction. Check author and committer metadata before publishing, and use a GitHub `noreply` email. Ignore rules do not remove tracked files or clean earlier commits.
+
 ## License
 
 Original skill instructions, code, documentation, and presentation assets in this project are licensed under [GNU AGPL v3.0](LICENSE) (`AGPL-3.0-only`, version 3 only).
