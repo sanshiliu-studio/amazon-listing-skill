@@ -30,6 +30,8 @@ Prefer official brand/manufacturer pages, Amazon product pages, USPTO/TMview or 
 
 ## Decision Rules
 
+For optimization, a potential brand match alone does not authorize deletion. Apply `SKILL.md`'s preservation rules: verify the specific infringement risk, preserve accurate seller-brand and substantiated compatibility information, and change only the risky expression. Record the original wording, action, reason, and verification source in Review Notes outside the copy block. If verification is unavailable or inconclusive, flag uncertainty and ask for verification rather than silently deleting the term. Other platform restrictions (for example a seller brand or ASIN in backend keywords) are separate from infringement and require a proposed correction for the user's decision.
+
 - If the term appears to be another company's brand, trademark, product line, model, or proprietary technology, do not use it as if it describes the seller's own product.
 - If the seller's product is genuinely compatible with that branded product, use clear compatibility wording such as `compatible with`, `for`, `fits`, `designed for`, or `intended for`.
 - Put compatibility language in the title only when it is necessary for shopper understanding and accurate to the product.

@@ -6,6 +6,8 @@ Primary references: [Use search terms effectively](https://sellercentral.amazon.
 
 ## Keyword Selection and Coverage
 
+When optimizing user-supplied Search Terms or a supplied keyword list, apply the preservation rules in `SKILL.md` before the selection/exclusion rules below. Internal duplicate words may be consolidated while retaining every distinct meaningful word. Without specific user approval, do not discard supplied words for relevance, unsupported attributes, byte budgets, ASIN restrictions, or stylistic preferences; retain a review draft and report those conflicts and proposed changes outside the copy block. Remove or rephrase only expressions with an evidenced trademark-infringement risk, documenting the action. The usual selection rules still govern newly suggested keywords and new drafting. Return only the single keyword line inside a `text` block for a Search Terms-only request; put counts and coverage notes outside it.
+
 Scope of deduplication for this skill: Search Terms is an independent keyword field. Deduplicate words inside that field only. A relevant keyword appearing in the title, bullets, item highlights, or product description remains eligible for Search Terms at its original relevance/user priority. Do not filter it out, deprioritize it, or mark it covered in Search Terms merely because it appears elsewhere. This is the user's keyword-selection workflow, not a claim that Amazon requires cross-field repetition.
 
 1. Start with the user's relevant supplied product keywords. Keep source keyword phrases identifiable in a working list so their coverage can be reviewed. If none were supplied, derive candidates from confirmed product facts and buyer search intent; label inferred candidates as suggestions rather than researched search-volume data.
@@ -51,6 +53,8 @@ Do not include:
 
 ## Example With Traceable Keywords
 
+This example shows selection for a newly drafted keyword field, not optimization of an existing field. For optimization, use the preservation variant below.
+
 Confirmed facts: a red, open-top polypropylene storage box for stationery on a home-office desk. No food-safety, waterproofing, stacking, or brand-compatibility evidence is supplied. The existing title is `Red Storage Box, Desk Organizer`; a bullet mentions `Office organizer for stationery`. These overlaps do not remove the product keywords from Search Terms.
 
 User candidates:
@@ -76,10 +80,16 @@ storage box bin desk desktop office organizer stationery holder red plastic cont
 
 Review Notes: The first nine candidates are represented through their distinct words in Search Terms; `box` and `organizer` each appear once inside that field. Keywords such as `storage box`, `desk organizer`, and `office organizer` remain eligible despite their presence in the title or bullet. `food safe box` is excluded because its food-safety modifier is unsupported, even though the generic word `box` remains. Do not describe that candidate as fully covered. The final keyword string is 108 UTF-8 bytes including spaces and fits the selected 249-byte budget. No keyword was omitted because of that budget or because it appeared in another field. This does not establish actual indexing or ranking.
 
+Optimization variant: if the user asks to optimize these supplied keywords, retain `food` and `safe` as well as all other distinct words in a review draft; do not silently apply the exclusion above. Label the draft and explain the unsupported food-safety claim outside the block, proposing removal of `food safe` for the user's decision. The copyable keyword content is:
+
+```text
+storage box bin desk desktop office organizer stationery holder red plastic container open top polypropylene food safe
+```
+
 Avoid sentence-shaped output such as:
 
 ```text
 organize your desk using this practical container that keeps everything tidy
 ```
 
-That text spends space on narration and omits much of the supplied product-keyword coverage. Before returning Search Terms, check coverage and remove unnecessary padding, punctuation, repeated words, brands, and unsupported claims.
+That text spends space on narration and omits much of the supplied product-keyword coverage. For new drafting, check coverage and remove unnecessary padding, punctuation, repeated words, brands, and unsupported claims. For optimization, preserve unique supplied content and propose non-trademark removals for the user's decision as described above.

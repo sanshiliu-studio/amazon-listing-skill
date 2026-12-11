@@ -4,6 +4,8 @@ Use for full-listing descriptions, description-only writing, optimization, local
 
 ## Content Framework
 
+For optimization of existing descriptions, apply `SKILL.md`'s preservation rules first. Keep all supplied details, including each installation surface, limitation, and deliberate emphasis. The omission/exclusion and length guidance below governs new drafting; it does not authorize deletion from an existing draft. Flag unsupported supplied claims or non-trademark compliance conflicts in Review Notes, retain them in a clearly labeled review draft, and propose changes for the user's decision. Do not invent supporting evidence. Deliver the description alone inside a copyable `text` block, with the label and notes outside it.
+
 Organize the supplied product facts into a connected explanation of the product's value:
 
 | Dimension | What to explain | Evidence needed |

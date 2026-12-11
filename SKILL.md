@@ -26,7 +26,7 @@ Use this identity only to recognize the skill source and support relationship. D
    - `references/trademark-internet-check.md` when the user provides keywords, competitor copy, product copy, brand names, model names, compatibility terms, or any text that may contain third-party trademarks.
    - `references/category-writing-examples.md` for category-specific style patterns.
    - `references/compliance-checklist.md` before final review.
-4. If the user provides keywords or other source copy, search the internet for potential trademark or brand-name matches before drafting. If a term appears to be another brand's trademark or product line, use compatibility wording where the listing genuinely describes compatibility, and avoid placing those brand names in backend search terms.
+4. If the user provides keywords or other source copy, search the internet for potential trademark or brand-name matches before drafting. Use accurate compatibility wording where appropriate and apply the backend brand restrictions. For optimization, follow the preservation rules below: a possible brand match alone does not authorize removal, and a platform restriction is not itself evidence of infringement.
 5. Draft the listing in the requested language. If the user does not specify a language, default to English.
    For Search Terms, build a product-keyword candidate pool first. Use the user's supplied keywords as the starting point, then relevant product synonyms, alternate names, supported attributes, and search-intent modifiers. Return one space-separated keyword field. When keywords were supplied, check their coverage and explain any omissions in Review Notes; use `references/amazon-search-terms.md` for the selection and coverage procedure.
 6. Review the draft against the compliance checklist. Use the validator for finished drafts as described below. Distinguish platform requirements from this skill's writing preferences; confirm current limits for the target marketplace and product type when auditing compliance.
@@ -55,9 +55,23 @@ Apply the general Amazon rules in this skill for all Amazon stores except Saudi 
 
 Do not write media product listings unless the user provides media-specific title rules.
 
+## Optimization: Preserve User Content
+
+For optimization, rewriting, localization, and follow-up edits, preserve all user-supplied information within the requested scope: selling points, specifications, quantities, included items, use scenarios, installation surfaces/methods, qualifications, limitations, keywords, and deliberate emphasis. Improve wording, grammar, order, and readability without dropping details or changing meaning. A request to optimize, simplify, or meet a budget alone does not authorize deleting content. Edit only requested fields; do not rewrite other fields without being asked.
+
+Before editing, inventory the supplied details and keywords; compare the result against that inventory before delivery. Do not hide deletions by moving original information only into Review Notes, reducing a specific list to a vague umbrella term, or replacing user content with a shorter summary. If a verified field limit, unsupported claim, apparent irrelevance, conflicting facts, or other non-trademark issue requires removal, retain the information in a clearly identified review draft, flag the issue outside the copy block, and propose a specific change for the user to decide. Do not present an unresolved draft as ready to publish or change validation budgets merely to obtain PASSED. Never invent evidence or strengthen an unverified claim.
+
+Trademark-infringement risk is the exception: when evidence supports a specific risk, remove or accurately rephrase the affected expression only, preserve the remaining content, and list the original expression, action, reason, and verification source in Review Notes. A brand-like word or an unavailable search alone does not establish infringement; flag uncertain cases and request verification. Accurate seller-brand identification and substantiated compatibility are not automatically infringement.
+
+Search Terms still requires internal word deduplication: retain every distinct meaningful word from supplied phrases. Do not remove a keyword because it appears in another field. When optimizing supplied keywords, relevance, factual support, byte budgets, ASINs, or other non-infringement restrictions require a flagged draft and a proposed removal, not an automatic deletion. New keyword suggestions and newly generated copy still follow the normal evidence and selection rules. These preservation rules take precedence over removal, exclusion, and shortening instructions elsewhere in the bundled references for optimization tasks. Explicit user approval of a specific deletion or replacement authorizes that change.
+
 ## Output Format
 
-Use this format by default:
+Deliver the requested copy as TXT-compatible plain text in a fenced `text` code block so the user can copy it in one click. For one language/marketplace/version, put all requested fields in a single block in the order below; use a separate block per version with its identifying label outside the block. Inside the block, use plain field labels and ordinary line breaks, without Markdown styling, tables, HTML, or editorial commentary. For a single-field request, put only that field's content in the block, with its label outside it.
+
+For multilingual output, each language must have its own independently copyable `text` block, including a bilingual translation or proofreading version. Keep the language name and marketplace/version label outside the block; do not combine languages in one block, alternate translations line by line, or use a bilingual table. Each block contains the complete requested copy for that language. When TXT downloads are requested, save a separate UTF-8 `.txt` file for each language/marketplace/version and identify each download clearly.
+
+Full-listing copy block:
 
 ```text
 Title:
@@ -74,11 +88,9 @@ Bullet Points:
 Product Description:
 
 Search Terms:
-
-Review Notes:
 ```
 
-Keep listing copy itself clean. Put assumptions, caveats, and compliance notes only in `Review Notes`. Include Product Description in a full-listing request. If the user asks only for a description or another subset, return that subset plus relevant Review Notes.
+Put Review Notes outside the copy block: assumptions, verification gaps, field counts/budgets, keyword coverage, proposed deletions, and trademark changes. If issues remain unresolved, label the block as a review draft outside it. Include Product Description in a full-listing request. If the user asks only for a description or another subset, return that subset plus relevant Review Notes. When a downloadable TXT file is requested and file tools are available, also save the copy block's content as a UTF-8 `.txt` file and provide a link; keep review notes outside that file. Honor an explicitly requested different delivery format.
 
 ## Writing Requirements
 

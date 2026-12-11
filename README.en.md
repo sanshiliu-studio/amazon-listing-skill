@@ -29,6 +29,8 @@
 
 ## What you get
 
+Copy is returned in one-click-copyable TXT-compatible `text` blocks, with review notes outside them. A UTF-8 `.txt` download can also be requested. Optimization preserves supplied content and details: only evidenced trademark-infringement corrections or specifically approved changes may remove content. Other issues, including length or missing evidence, are flagged with proposed corrections for the user's decision. Internal Search Terms deduplication retains distinct meaningful words.
+
 | Deliverable | Purpose |
 | --- | --- |
 | Title | Product identity and key attributes |
