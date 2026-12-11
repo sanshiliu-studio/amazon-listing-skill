@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/readme-banner.svg" alt="Amazon Listing Skill 文案工作流" width="1200" />
+  <img src="assets/readme-banner.svg" alt="三十六亚马逊文案生成器 文案工作流" width="1200" />
 </p>
 
-<h1 align="center">Amazon Listing Skill</h1>
+<h1 align="center">三十六亚马逊文案生成器</h1>
 
 <p align="center">
   <strong>围绕真实产品信息，生成可核对的亚马逊商品文案。</strong>
@@ -58,7 +58,7 @@
 安装后，在 Codex 中发送下面这段请求，或换成你自己的产品资料：
 
 ```text
-使用 $amazon-listing-skill，生成美国站英文完整 Listing。
+使用 $sanshiliu-amazon-listing-skill，生成美国站英文完整 Listing。
 
 产品：红色聚丙烯无盖收纳盒
 尺寸：20 × 15 × 10 cm
@@ -79,7 +79,7 @@ office organizer, stationery holder, red plastic container, open top box
 ### 只写产品描述
 
 ```text
-使用 $amazon-listing-skill，只生成英文产品描述。
+使用 $sanshiliu-amazon-listing-skill，只生成英文产品描述。
 产品事实：（填写已确认的产品资料）
 目标站点：（填写）
 消费者最关注的问题及已确认答案：（填写）
@@ -91,7 +91,7 @@ office organizer, stationery holder, red plastic container, open top box
 ### 只整理 Search Terms
 
 ```text
-使用 $amazon-listing-skill，只生成 Search Terms 和简短审核备注。
+使用 $sanshiliu-amazon-listing-skill，只生成 Search Terms 和简短审核备注。
 产品事实：（填写）
 目标站点和语言：（填写）
 候选关键词及优先级：（粘贴）
@@ -119,7 +119,7 @@ desk desktop office organizer
 
 ```powershell
 New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.agents\skills" | Out-Null
-git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git "$env:USERPROFILE\.agents\skills\amazon-listing-skill"
+git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git "$env:USERPROFILE\.agents\skills\sanshiliu-amazon-listing-skill"
 ```
 
 </details>
@@ -129,14 +129,14 @@ git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git "$env:USE
 
 ```bash
 mkdir -p ~/.agents/skills
-git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git ~/.agents/skills/amazon-listing-skill
+git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git ~/.agents/skills/sanshiliu-amazon-listing-skill
 ```
 
 </details>
 
-也可以[下载完整源码 ZIP](https://github.com/sanshiliu-studio/amazon-listing-skill/archive/refs/heads/main.zip)，将包内技能目录命名为 `amazon-listing-skill`，放入所选的技能发现目录。更新没有被识别时，可以重启 Codex。
+也可以[下载完整源码 ZIP](https://github.com/sanshiliu-studio/amazon-listing-skill/archive/refs/heads/main.zip)，将包内技能目录命名为 `sanshiliu-amazon-listing-skill`，放入所选的技能发现目录。更新没有被识别时，可以重启 Codex。
 
-已有旧路径安装请按实际位置更新，避免同时维护两份名称相同、都会被加载的技能。找不到技能时，也可按[使用说明](使用说明.md)通过完整文件路径指定 `SKILL.md`。
+已有安装请在原位置更新，再把技能文件夹改名为 `sanshiliu-amazon-listing-skill`。找不到技能时，也可按[使用说明](使用说明.md)通过完整文件路径指定 `SKILL.md`。
 
 ### 更新已有安装
 

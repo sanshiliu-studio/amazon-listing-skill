@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/readme-banner.svg" alt="Amazon Listing Skill copy workflow" width="1200" />
+  <img src="assets/readme-banner.svg" alt="Sanshiliu Amazon Listing Copy Generator copy workflow" width="1200" />
 </p>
 
-<h1 align="center">Amazon Listing Skill</h1>
+<h1 align="center">Sanshiliu Amazon Listing Copy Generator</h1>
 
 <p align="center">
   <strong>Product facts in. Structured, reviewable Amazon copy out.</strong>
@@ -59,22 +59,22 @@ Windows PowerShell:
 
 ```powershell
 New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.agents\skills" | Out-Null
-git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git "$env:USERPROFILE\.agents\skills\amazon-listing-skill"
+git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git "$env:USERPROFILE\.agents\skills\sanshiliu-amazon-listing-skill"
 ```
 
 macOS / Linux:
 
 ```bash
 mkdir -p ~/.agents/skills
-git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git ~/.agents/skills/amazon-listing-skill
+git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git ~/.agents/skills/sanshiliu-amazon-listing-skill
 ```
 
-You can also download the [complete source ZIP](https://github.com/sanshiliu-studio/amazon-listing-skill/archive/refs/heads/main.zip), extract the skill folder as `amazon-listing-skill`, and place it in a discovery directory. If an update does not appear, restart Codex. Existing legacy installations should be updated at their actual location; avoid maintaining multiple active copies with the same name.
+You can also download the [complete source ZIP](https://github.com/sanshiliu-studio/amazon-listing-skill/archive/refs/heads/main.zip), extract the skill folder as `sanshiliu-amazon-listing-skill`, and place it in a discovery directory. If an update does not appear, restart Codex. For an existing installation, update in place and rename the skill folder to `sanshiliu-amazon-listing-skill`.
 
 ## Quick start
 
 ```text
-Use $amazon-listing-skill to generate a complete English Amazon US listing.
+Use $sanshiliu-amazon-listing-skill to generate a complete English Amazon US listing.
 
 Product: red polypropylene storage box, open top, no lid
 Dimensions: 20 × 15 × 10 cm

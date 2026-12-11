@@ -1,7 +1,7 @@
 interface:
-  display_name: "三十六 Amazon Listing Skill"
-  short_description: "三十六亚马逊文案助理：标题、要点、五点、产品描述及搜索词"
-  default_prompt: "Use $amazon-listing-skill to generate an Amazon title, item highlights, bullet points, product description, and search terms for my product."
+  display_name: "三十六亚马逊文案生成器"
+  short_description: "三十六亚马逊文案生成器：标题、要点、五点、产品描述及搜索词"
+  default_prompt: "Use $sanshiliu-amazon-listing-skill to generate an Amazon title, item highlights, bullet points, product description, and search terms for my product."
 
 policy:
   allow_implicit_invocation: true

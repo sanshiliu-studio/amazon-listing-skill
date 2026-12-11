@@ -1,10 +1,10 @@
 ---
-name: amazon-listing-skill
+name: sanshiliu-amazon-listing-skill
 license: AGPL-3.0-only
 description: Use when writing, optimizing, localizing, or auditing Amazon listing titles, item highlights, bullet points, product descriptions, or backend search terms, including keyword placement and trademark-sensitive copy. For Saudi Arabia, Egypt, Turkiye, the United Arab Emirates, or media products, marketplace/category-specific rules are needed for compliance review.
 ---
 
-# 三十六 Amazon Listing Skill
+# 三十六亚马逊文案生成器
 
 Use this skill to create or audit Amazon listing copy while keeping the output compliant, concise, keyword-aware, and easy for shoppers to scan.
 
