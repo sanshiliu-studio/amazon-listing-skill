@@ -1,93 +1,141 @@
 <p align="center">
-  <img src="assets/readme-banner.svg" alt="Sanshiliu Amazon Listing Copy Generator copy workflow" width="1200" />
+  <img src="assets/readme-banner.svg" alt="Five Amazon listing fields with separate review notes" width="1200" />
 </p>
 
 <h1 align="center">Sanshiliu Amazon Listing Copy Generator</h1>
 
 <p align="center">
-  <strong>Product facts in. Structured, reviewable Amazon copy out.</strong>
+  <strong>Draft or refine Amazon listings in Codex from your product details. Copy each language separately.</strong>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Codex-Skill-0f766e?style=flat-square" alt="Codex Skill" />
   <img src="https://img.shields.io/badge/Output-5_fields-2563eb?style=flat-square" alt="5 copy fields" />
-  <img src="https://img.shields.io/badge/Tests-24_cases-16a34a?style=flat-square" alt="24 regression test cases" />
-  <img src="https://img.shields.io/badge/Author-Sanshiliu-7c3aed?style=flat-square" alt="Author Sanshiliu" />
+  <img src="https://img.shields.io/badge/Copy-TXT-16a34a?style=flat-square" alt="Copy as plain text" />
+  <img src="https://img.shields.io/badge/Output-Multilingual-7c3aed?style=flat-square" alt="Multilingual output" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-0284c7?style=flat-square" alt="License AGPL-3.0-only" /></a>
 </p>
 
 <p align="center">
+  <a href="#install">Install</a> ·
   <a href="#quick-start">Quick start</a> ·
-  <a href="使用说明.md">Usage guide</a> ·
-  <a href="SKILL.md">Skill instructions</a> ·
-  <a href="RELEASE_NOTES.md">Major update</a> ·
+  <a href="#example-output">Example output</a> ·
+  <a href="使用说明.md">Usage guide (Chinese)</a> ·
+  <a href="#changelog">Changelog</a> ·
   <a href="README.md">中文</a> ·
   <a href="https://sanshiliu.com">Sanshiliu</a>
 </p>
 
----
+<p align="center">Invoke with <code>$sanshiliu-amazon-listing-skill</code></p>
 
-## What you get
+## What you can do
 
-Copy is returned in one-click-copyable TXT-compatible `text` blocks, with review notes outside them. A UTF-8 `.txt` download can also be requested. Optimization preserves supplied content and details: only evidenced trademark-infringement corrections or specifically approved changes may remove content. Other issues, including length or missing evidence, are flagged with proposed corrections for the user's decision. Internal Search Terms deduplication retains distinct meaningful words.
-
-| Deliverable | Purpose |
+| Task | Result |
 | --- | --- |
-| Title | Product identity and key attributes |
-| Item Highlights | Concise details that complement the title |
-| Bullet Points | Distinct features, uses, and buyer decision points |
-| Product Description | Connected paragraphs about verified features, uses, specifications, and buyer concerns |
-| Search Terms | A space-separated product-keyword field, with internal deduplication and coverage review |
-| Review Notes | Missing information, selected budgets, and verification needs |
-
-Request a full listing or only the parts you need. Product Description is a standard text field; A+ modules are separate deliverables.
-
-## October 2026 major update
-
-- **Product descriptions:** standalone or full-listing generation, with a four-part content framework and a dedicated validator mode.
-- **Search Terms:** source-keyword coverage, explicit exclusion reasons, and deduplication only within the backend field. Relevant title or bullet keywords remain eligible.
-- **Validation:** Unicode-aware handling, UTF-8 byte budgets, strict input types, decimal specifications, and configurable limits.
-- **Documentation:** copyable request templates, a Chinese usage guide, and regression coverage.
-
-Read the [update notes](RELEASE_NOTES.md) for compatibility and migration details.
+| Write a listing | Get a title, item highlights, bullet points, a product description and backend search terms, together or individually. |
+| Organize search terms | Get one keyword line and a summary of coverage, including reasons for omissions. |
+| Localize copy | Copy each language, marketplace or version separately. |
+| Edit existing copy | Refine selected fields while preserving specifications, conditions, accessories and keywords. |
+| Check a draft | Find formatting issues, length overruns, possible trademark risks and claims that need evidence. |
+| Export text | Copy the listing without review notes or request separate UTF-8 text files. |
 
 ## Install
 
-Choose one local installation location. [OpenAI's current guidance](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) lists `~/.agents/skills` for user skills and `.agents/skills` for repository skills.
+[Download the ZIP](https://github.com/sanshiliu-studio/amazon-listing-skill/archive/refs/heads/main.zip) and extract it. Rename the folder that directly contains `SKILL.md` to `sanshiliu-amazon-listing-skill`. Put that folder in one of the following locations.
 
-Windows PowerShell:
+- **All projects** — `%USERPROFILE%\.agents\skills\` on Windows or `~/.agents/skills/` on macOS and Linux.
+- **One project** — `.agents/skills/` under the project root.
+
+For a user-wide Git installation, choose the command for your system.
+
+<details>
+<summary><strong>Windows PowerShell</strong></summary>
 
 ```powershell
 New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.agents\skills" | Out-Null
 git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git "$env:USERPROFILE\.agents\skills\sanshiliu-amazon-listing-skill"
 ```
 
-macOS / Linux:
+</details>
+
+<details>
+<summary><strong>macOS / Linux</strong></summary>
 
 ```bash
 mkdir -p ~/.agents/skills
 git clone https://github.com/sanshiliu-studio/amazon-listing-skill.git ~/.agents/skills/sanshiliu-amazon-listing-skill
 ```
 
-You can also download the [complete source ZIP](https://github.com/sanshiliu-studio/amazon-listing-skill/archive/refs/heads/main.zip), extract the skill folder as `sanshiliu-amazon-listing-skill`, and place it in a discovery directory. If an update does not appear, restart Codex. For an existing installation, update in place and rename the skill folder to `sanshiliu-amazon-listing-skill`.
+</details>
+
+Already installed? [Update in place](#update-an-existing-installation), then rename the old `amazon-listing-skill` directory to `sanshiliu-amazon-listing-skill`. The GitHub repository is still named `amazon-listing-skill`.
+
+If Codex does not find the skill, check that `SKILL.md` sits directly inside the renamed folder and restart Codex. [OpenAI skill locations](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 ## Quick start
 
-```text
-Use $sanshiliu-amazon-listing-skill to generate a complete English Amazon US listing.
+Try this fictional product in Codex, then replace the details with your own.
 
-Product: red polypropylene storage box, open top, no lid
-Dimensions: 20 × 15 × 10 cm
-Quantity: one box
-Use: stationery storage on a home-office desk
-Buyer concerns: lid, dimensions, material, and package contents
+```text
+Use $sanshiliu-amazon-listing-skill to write a complete English listing for Amazon US.
+
+Product: unbranded red polypropylene storage box, open top, no lid
+External dimensions: 20 cm long, 15 cm wide, 10 cm high
+Contents: one box only, no stationery
+Use: holding pens, sticky notes and other stationery on a home office desk
 Keywords: storage box, storage bin, desk organizer, desktop organizer,
 office organizer, stationery holder, red plastic container, open top box
 
-Use confirmed facts only. Ask about important missing details before drafting.
+Include dimensions and package contents. Check keyword coverage.
+Ask about missing critical details before drafting.
 ```
 
-To write only a description, specify that deliverable. To write only Search Terms, provide product facts and candidate keywords, then ask for one keyword line plus concise coverage notes.
+## Example output
+
+```text
+Title:
+Red Open-Top Storage Box for Desk Supplies, 1 Pack
+
+Item Highlights:
+Polypropylene, 20 × 15 × 10 cm (7.9 × 5.9 × 3.9 in), Home Office Stationery Organizer
+
+Bullet Points:
+1. Open top: Reach for pens and sticky notes without lifting a lid
+2. Desk space: Compare the 20 × 15 cm (7.9 × 5.9 in) footprint with the space beside your keyboard
+3. Height: Check the 10 cm (3.9 in) height against the space under your desk shelf
+4. Material: Red polypropylene body for keeping stationery together in one spot
+5. Package contents: One storage box supplied without a lid or stationery
+
+Product Description:
+Keep pens, sticky notes and other stationery together on your desk. The open top lets you pick out what you need while you work.
+
+The red polypropylene box measures 20 × 15 × 10 cm (7.9 × 5.9 × 3.9 in). The package includes one box. A lid and stationery are not included.
+
+Search Terms:
+storage box bin desk desktop office organizer stationery holder red plastic container open top
+```
+
+**Sample review notes** — Title length is 50 characters. Search Terms uses 94 UTF-8 bytes including spaces. All words from the eight supplied phrases are present, with shared words listed once. Verify the measurements, package contents and category limits before publishing.
+
+## Copy each language separately
+
+Ask for just the product description in English and a Chinese translation for review. Each version has its own copy block. You can also request separate UTF-8 `.txt` files by language, marketplace and version.
+
+**US listing · English**
+
+```text
+Keep pens, sticky notes and other stationery together on your desk. The open top lets you pick out what you need while you work.
+
+The red polypropylene box measures 20 × 15 × 10 cm (7.9 × 5.9 × 3.9 in). The package includes one box. A lid and stationery are not included.
+```
+
+**Chinese translation for review**
+
+```text
+把笔、便签和其他文具集中放在桌面上。敞口设计方便你在工作时直接取用。
+
+这款红色聚丙烯收纳盒的尺寸为 20 × 15 × 10 厘米（约 7.9 × 5.9 × 3.9 英寸）。包装内含一个收纳盒，不含盖子和文具。
+```
 
 ## Keyword behavior
 
@@ -95,9 +143,35 @@ Deduplicate words **inside Search Terms**. Do not exclude a relevant term simply
 
 For example, `desk organizer`, `desktop organizer`, and `office organizer` can contribute `desk desktop office organizer`. Coverage review checks the final backend field itself; placement in another field does not count as backend coverage. Neither coverage nor a passing validation result guarantees indexing or ranking.
 
+## Edit an existing listing
+
+The skill preserves the details you supplied. It flags conflicting facts, length issues or missing evidence for your decision. If evidence supports a trademark infringement risk, it may revise or remove the affected wording and will explain the change and cite the source.
+
+```text
+Use $sanshiliu-amazon-listing-skill to revise only the English bullet points.
+Keep all specifications, conditions and package contents.
+List proposed cuts separately for my approval.
+Original bullets: [paste here]
+```
+
+## More prompts
+
+```text
+Use $sanshiliu-amazon-listing-skill to write only the product description.
+Marketplace and language: [specify]
+Verified features, intended use, specifications and buyer concerns: [paste here]
+```
+
+```text
+Use $sanshiliu-amazon-listing-skill to write only Search Terms.
+Marketplace, language and product details: [specify]
+Candidate keywords in priority order: [paste here]
+Explain any omissions in separate review notes.
+```
+
 ## Validate a draft
 
-Everyday use is conversational; no terminal work is required from the seller. The bundled script uses the Python standard library and performs mechanical checks.
+Ask Codex to validate your draft, or run these commands from the skill directory. The validator uses the Python standard library.
 
 ```bash
 python scripts/validate_listing.py listing.json --require-description
@@ -105,9 +179,19 @@ python scripts/validate_listing.py description.json --description-only
 python scripts/validate_listing.py --help
 ```
 
-Default budgets: title 75 characters; highlights 125; at least three bullets, 10–255 characters each; description 2,000 characters; full-field Search Terms 249 UTF-8 bytes including spaces. Five bullets remain a writing preference. Confirm current marketplace and product-type limits rather than treating these defaults as universal policy.
+The default budgets are 75 characters for titles, 125 for highlights and 2,000 for descriptions. Validation expects at least three bullets of 10–255 characters each. Search Terms has a draft budget of 249 UTF-8 bytes including spaces. Five bullets remain a writing preference. Confirm current marketplace and product-type limits rather than treating these defaults as universal policy.
 
 Existing JSON may omit `product_description`. Use `--require-description` for new full listings. See [SKILL.md](SKILL.md) for the schema, options, and manual-review boundaries.
+
+## Scope and review
+
+For Saudi Arabia, Egypt, Türkiye and the UAE, provide local rules or treat the output as a general draft pending local review. **Media products require category-specific title rules before drafting.** Check product facts, packaging, trademark use, compatibility and regulated claims. The seller handles publication on Amazon.
+
+## Changelog
+
+- **December 15, 2026** — Full listing example, bilingual copy blocks and folder migration instructions.
+- **December 11, 2026** — New invocation name, separately copyable language versions and editing safeguards. [Full changelog in Chinese](<Update Log.md>)
+- **October 2026** — Product descriptions, keyword coverage and configurable validation. [Release notes in Chinese](RELEASE_NOTES.md)
 
 ## Update an existing installation
 
@@ -117,11 +201,7 @@ In an installation created with Git, with local changes reviewed and handled fir
 git pull --ff-only
 ```
 
-For ZIP installations, back up local edits and follow the [migration guidance](RELEASE_NOTES.md#如何更新已有安装).
-
-## Scope and review
-
-General listing workflows are supported. Saudi Arabia, Egypt, Turkiye, the UAE, and media categories require marketplace/category-specific rules for compliance review. Verify product facts, packaging, trademark use, compatibility, and regulated claims. Internet trademark checks are directional. The skill does not publish listings to Amazon automatically.
+For ZIP installations, back up local edits and follow the [migration guidance in Chinese](RELEASE_NOTES.md#如何更新已有安装).
 
 ## Development
 
@@ -129,7 +209,7 @@ General listing workflows are supported. Saudi Arabia, Egypt, Turkiye, the UAE, 
 python -B -m unittest discover -s tests -v
 ```
 
-## Protecting work data in releases
+### Protecting work data in releases
 
 Publish only the source files explicitly allowed by `.gitignore`. Product inputs/outputs, task-specific style and correction records, historical working copies, and credentials are excluded. Review the allowlist when adding reusable source files; build releases from a reviewed source tree rather than zipping the whole working directory.
 

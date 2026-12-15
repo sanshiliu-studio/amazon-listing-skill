@@ -18,7 +18,7 @@
     <text x="65" y="244" fill="#c6d4df" font-size="20">Every field, grounded in product facts.</text>
     <text x="65" y="274" fill="#769faf" font-size="12" letter-spacing="1.1">DRAFT / REFINE / LOCALIZE / CHECK</text>
     <path d="M65 317H492" stroke="#7ca6b3" stroke-opacity=".22"/>
-    <text x="65" y="352" fill="#e5edf5" font-size="15" font-weight="600" letter-spacing="2">SANSHILIU</text>
+    <text x="65" y="352" fill="#e5edf5" font-size="15" font-weight="600" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" letter-spacing="1">三十六亚马逊文案生成器 · SANSHILIU</text>
     <text x="65" y="377" fill="#85acbc" font-size="12">sanshiliu.com</text>
     <g fill="#193344" stroke="#335263">
       <rect x="622" y="91" width="182" height="238" rx="16"/>

@@ -24,6 +24,10 @@ Use a task-specific record when the user identifies it as relevant to the curren
 
 When maintaining or publishing this skill, select only the explicit source-file allowlist in `.gitignore`; update that list deliberately when adding a reusable source file. Keep product inputs/outputs, task notes, one-off style records, local paths, credentials, and historical working copies out of source commits and release archives. Do not derive public examples or test fixtures from real work documents without the user's explicit authorization to publish that content; use independent generic examples. Inspect the final file list and commit author/committer metadata before updating a public branch. Use a GitHub `noreply` identity for commits, and stop rather than publishing if the available tool cannot avoid exposing a personal email. Ignore rules do not remove already tracked files or sanitize earlier commits; audit those separately. Local work records may remain on disk and must not be deleted or moved merely to prepare a release.
 
+## Maintaining the Changelog
+
+With every update to the skill itself, including documentation-only changes, add a concise Chinese entry to `Update Log.md` in the same change. Use the existing `## YYYYMMDD` heading for the update date or insert it at the top. Before delivery or publication, compare the entry with the final diff and fill any gaps without duplicating entries. Describe only changes to the shared skill. Keep individual listing tasks and private work details out of the log.
+
 ## Core Workflow
 
 1. Identify the target marketplace, output language, product category, product type, and requested deliverables.
